@@ -182,13 +182,16 @@ separately with `pip uninstall agent-kickstart`.
 ## Install from the Hermes Labs plugin marketplace
 
 Agent Kickstart is also listed in the Hermes Labs Claude Code plugin marketplace,
-[hermes-labs-ai/claude-plugins](https://github.com/hermes-labs-ai/claude-plugins).
+[hermes-labs-ai/plugins](https://github.com/hermes-labs-ai/plugins).
 Inside Claude Code, run:
 
 ```text
-/plugin marketplace add hermes-labs-ai/claude-plugins
+/plugin marketplace add hermes-labs-ai/plugins
 /plugin install agent-kickstart@hermes-labs
 ```
+
+If this fails with `Cannot add marketplace "hermes-labs"`, follow [these two steps](https://github.com/hermes-labs-ai/plugins#if-you-added-hermes-labs-from-another-repository).
+Do not remove the old marketplace. That uninstalls its plugins.
 
 The plugin's entry command is `/agent-kickstart:kickstart`. A plugin install
 provides the commands and lifecycle hooks but not Kickstart's project permission
